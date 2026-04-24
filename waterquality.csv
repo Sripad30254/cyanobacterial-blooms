@@ -1,0 +1,9 @@
+temperature,pH,nutrients,oxygen,risk
+25,7.2,3.2,6.0,Low
+30,8.5,6.5,4.2,High
+28,7.8,5.1,5.0,Medium
+22,6.9,2.8,6.5,Low
+27,7.5,4.0,5.8,Medium
+31,8.2,6.8,4.0,High
+29,7.9,5.5,4.8,Medium
+24,7.0,3.0,6.2,Low
